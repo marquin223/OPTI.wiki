@@ -1,4 +1,3 @@
-## Home
 Seja bem-vindo à wiki do OPTI!
 
 1. [Instalação]()
