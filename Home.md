@@ -10,5 +10,5 @@ Seja bem-vindo à wiki do OPTI!
 
 5. [Contribuição]()
 
-6. [Colaboradores]()
+6. [Colaboradores](https://github.com/marquin223/OPTI/wiki/Colaboradores)
 
