@@ -2,7 +2,7 @@
 
 |            Colaboradores             |                    GitHub                   |
 | :---------------------------------- | :------------------------------------------ |
-| ![José](https://github.com/josejunior2023.png?size=20) José Albanir de Re Júnior   |      https://github.com/josejunior2023 |
+| ![José](https://github.com/josejunior2023) José Albanir de Re Júnior   |      https://github.com/josejunior2023 |
 
 |            Colaboradores             |                    GitHub                   |
 | :---------------------------------- | :------------------------------------------ |
