@@ -33,4 +33,4 @@ Reduzirá a perda de produtividade e erros, assim melhorando a gestão de tempo 
 Irá aumentar a produtividade e qualidade do serviço ofertado ao cliente. Também reduzirá custos operacionais visto que o profissional não vai se deslocar para atendimentos em horários errados.  Isso vai contribuir muito para a redução de estresse e sobrecarga de trabalho do profissional, consequentemente a empresa vai ter uma significativa melhora na colaboratividade e eficácia da equipe.   
 
 ## Requisitos Técnicos
-As tecnologias utilizadas nesse projeto serão PHP e Bootstrap. Tecnologias que foram escolhidas devido à sua escalabilidade, manutenção, desenvolvimento ágil e interface atraente.
+As tecnologias utilizadas nesse projeto serão PHP, Bootstrap, nginx e docker. Tecnologias que foram escolhidas devido à sua escalabilidade, manutenção, desenvolvimento ágil e interface atraente.
