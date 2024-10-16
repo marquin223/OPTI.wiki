@@ -3,6 +3,8 @@
 * [Impacto](#Impacto)
 * [Requisitos Técnicos](#Requisitos-Técnicos)
 
+Vídeo da apresentação : [Vídeo](https://youtu.be/RodrJzAf8AY?si=midDqhyVhpJEE_Gt)
+
 ## Tema
 Organizador Para TI (OPTI) - Um Sistema para Gestão de Serviços de Manutenção
 	
