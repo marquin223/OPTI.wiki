@@ -2,6 +2,8 @@
 * [Atendimento](#Atendimento)
 * [Agendamento](#Agendamento)
 
+Vídeo de explicação: [Vídeo](https://youtu.be/VwlyELgrBtM)
+
 # Atendimento
 ![image](https://github.com/user-attachments/assets/53c71c8f-cda0-4007-8249-ac24c92b908a)
 
