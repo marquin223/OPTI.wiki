@@ -5,9 +5,9 @@
 Vídeo de explicação: [Vídeo](https://youtu.be/VwlyELgrBtM)
 
 # Atendimento
-![image](https://github.com/user-attachments/assets/53c71c8f-cda0-4007-8249-ac24c92b908a)
+![image](https://github.com/user-attachments/assets/e2591d4b-4ad8-4f13-acd0-09aa5087ae09)
 
 
 
 # Agendamento
-![image](https://github.com/user-attachments/assets/c2d10f52-efe3-4b42-8a39-02159f5221b9)
+![image](https://github.com/user-attachments/assets/a8c6e97c-53ba-44ff-a784-203f312d6302)
