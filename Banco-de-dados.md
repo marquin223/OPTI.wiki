@@ -2,8 +2,9 @@
 
 Aqui esta o banco de dados que será utilizado na nossa aplicação
 
- Vídeo de explicação: [Vídeo](https://youtu.be/3kjhXJiL8l0)
+ Vídeo de explicação: [Vídeo](https://youtu.be/HiyaK7OlIJk)
 
 
-![image](https://github.com/user-attachments/assets/cba8dfcf-4d0d-4308-bb68-a323101d5f3a)
+
+![OPTI bd drawio](https://github.com/user-attachments/assets/6ec87c3d-6eed-44de-9869-de1fa1170e97)
 
