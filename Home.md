@@ -13,6 +13,6 @@ Otimize a produtividade da sua loja de manutenção de hardwares. Com o software
 
 *  [Login](https://github.com/marquin223/OPTI/wiki/Login)
 
-*  [Login](https://github.com/marquin223/OPTI/wiki/CRUD)
+*  [CRUD](https://github.com/marquin223/OPTI/wiki/CRUD)
 
 
