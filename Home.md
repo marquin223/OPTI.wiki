@@ -15,4 +15,9 @@ Otimize a produtividade da sua loja de manutenção de hardwares. Com o software
 
 *  [CRUD](https://github.com/marquin223/OPTI/wiki/CRUD)
 
+*  [Nx1](https://github.com/marquin223/OPTI/wiki/Relações-Nx1)
+
+*  [Upload de imagem](https://github.com/marquin223/OPTI/wiki/Upload-de-imagem)
+
+*  [AJax](https://github.com/marquin223/OPTI/wiki/Requisição-Ajax)
 
