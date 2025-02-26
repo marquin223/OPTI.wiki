@@ -1,3 +1,3 @@
 No vídeo abaixo mostramos como implementamos a relação Nx1 na nossa aplicação com os tickets.
 
-[Vídeo](https://www.youtube.com/watch?v=VmmAEAFQJI8)
+[Vídeo](https://www.youtube.com/watch?v=O0ou2mOa2hY)
